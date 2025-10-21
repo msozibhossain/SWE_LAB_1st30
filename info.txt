@@ -6,3 +6,8 @@ Roll: 2103096
 Name: Md. Sajedul Islam
 Repository: https://github.com/sajid1495/sajid1495.github.io
 Live Portfolio: https://sajid1495.github.io/
+
+Roll: 2103111
+Name: Nazifa Fairuz Zuthi
+Repository: https://github.com/ZohanaZuthi/Nazifa-Fairuz-Zuthi.github.io
+Live Portfolio: https://zohanazuthi.github.io/Nazifa-Fairuz-Zuthi.github.io/
