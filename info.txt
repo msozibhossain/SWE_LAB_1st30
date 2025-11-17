@@ -9,4 +9,4 @@ Live Portfolio: https://sajid1495.github.io/
 Roll: 2103106
 Name: Mostafa Labib
 Repository: https://github.com/MostafaLabib21/MostafaLabib21.github.io
-Live Portfolio: https://mostafalabibruet.github.io/
+Live Portfolio: https://MostafaLabib21.github.io/
